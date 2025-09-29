@@ -1,0 +1,55 @@
+/* 상단 내비게이션 */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.topnav .brand {
+  font-weight: 800;
+  letter-spacing: .2px;
+  margin-right: 8px;
+}
+.topnav .links {
+  display: flex;
+  gap: 12px;
+}
+.topnav a {
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: #444;
+  font-weight: 500;
+}
+.topnav a.active {
+  background: #111;
+  color: #fff;
+}
+
+/* 메인 영역 */
+.main { min-height: calc(100vh - 56px); }
+
+/* 기본 지도 페이지 높이 */
+.page-map {
+  width: 100%;
+  height: calc(100vh - 56px);
+}
+
+/* NotFound */
+.notfound {
+  padding: 16px;
+  color: #666;
+}
+
+/* 사이드바/카드 공통 느낌(필요 시 재사용) */
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+}
